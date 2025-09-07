@@ -1,0 +1,17 @@
+form {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    width: 100%;
+    max-width: 400px;
+    gap: 4px;
+    border: none;
+    border-radius: 8px;
+    background-color: chartreuse;
+}
+
+form span {
+    color: red;
+}
